@@ -17,5 +17,5 @@ To keep a live chicken just put them close to a Chicken Feeder.
 
 ### Additional Info
 * Eggs can be thrown to spawn new chicken (chance of 5%) or fried and eaten.
-* Raw Chicken Flesh can be cooked to be consumed and better supply the hunger of the player.
+* Raw Chicken Flesh can be cooked to be consumed and better supply the player hunger.
 * Chicken Feeder can be filled with Wheat Seeds.
