@@ -9,7 +9,7 @@ Welcome to the mob-engine wiki!
 
 ## Features
 ### Hunger
-Some MOBs may have food and hydration needs (mainly animals). Different items may represent one food unit for one single MOB and the feed time interval may vary for each type of MOB. Feeders can also be used to store many food units. MOb hydration is simpler since it is not necessary to refuel.
+Some MOBs may have food and hydration needs (mainly animals). Different items may represent one food unit for one single MOB and the feed time interval may vary for each type of MOB. Feeders can also be used to store many food units. MOB hydration is simpler since it is not necessary to refuel.
 
 ### MOB nodes
 MOB nodes are basically a place where the MOB can sleep. 
