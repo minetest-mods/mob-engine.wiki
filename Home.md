@@ -2,7 +2,7 @@ Welcome to the mob-engine wiki!
 
 ## Default MOBs
 * [Chicken](https://github.com/minetest-mods/mob-engine/wiki/Chicken)
-* Sheep
+* [Sheep](https://github.com/minetest-mods/mob-engine/wiki/Sheep)
 * Zombie
 * Ghost
 * Oerkki
