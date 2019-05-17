@@ -11,3 +11,6 @@ Welcome to the mob-engine wiki!
 ## MOB nodes
 MOB nodes are basically a place where the MOB can sleep. 
 It may have other utilities but the main goal is to keep the MOB in case of cleaning server objects.
+
+## Feeders
+Feeder are basically blocks for storing many food portions of that will be used by captive animals.
