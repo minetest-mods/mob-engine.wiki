@@ -13,7 +13,7 @@ They can be found in green biomes. This represents the majority of environments 
 ### Breeding
 Nest is used to set the dwelling of a chicken where they drop daily eggs.
 New chickens will be born in the nest after a while, the more chickens, the more births.
-To keep a live chicken just put them close to a Chicken Feeder which can be filled with seeds.
+To keep a live chicken just put them close to a Chicken Feeder.
 
 ### Additional Info
 * Eggs can be thrown to spawn new chicken (chance of 5%) or fried and eaten.
