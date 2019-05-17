@@ -12,7 +12,7 @@ Welcome to the mob-engine wiki!
 Some MOBs may have food and hydration needs (mainly animals). Different items may represent one food unit for one single MOB and the feed time interval may vary for each type of MOB. Feeders can also be used to store many food units. MOB hydration is simpler since it is not necessary to refuel.
 
 ### MOB nodes
-MOB nodes are basically a place where the MOB can sleep. 
+MOB nodes are basically a place where he can sleep. 
 It may have other utilities but the main goal is to keep the MOB in case of cleaning server objects.
 
 ### Feeders
