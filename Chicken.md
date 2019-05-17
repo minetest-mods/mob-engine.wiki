@@ -2,6 +2,8 @@
 * Health Points: 5
 * Posture: Friendly
 * Drop: Raw Chicken Flesh (1|100%), Feather (1-2|45%)
+* Feed: Chicken Feeder
+* Hydration: _not necessary_
 
 ### How to find
 They can be found in green biomes. This represents the majority of environments with vegetation.
