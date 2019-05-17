@@ -17,4 +17,4 @@ To keep a live sheep just put them close to a Sheep Feeder.
 
 ### Additional Info
 * Raw Sheep Flesh can be cooked to be consumed and better supply the player hunger.
-* Sheep Feeder which can be filled with Straw.
+* Sheep Feeder can be filled with Straw.
