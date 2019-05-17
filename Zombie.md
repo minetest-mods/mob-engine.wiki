@@ -6,4 +6,4 @@
 * **Drop:** Rotten Flesh (1-2|70%)
 
 ### How to find
-All biomes and caves
+All biomes and caves.
