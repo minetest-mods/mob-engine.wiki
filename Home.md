@@ -1,7 +1,7 @@
 Welcome to the mob-engine wiki!
 
 ## Default MOBs
-* Chicken
+* [Chicken](https://github.com/minetest-mods/mob-engine/wiki/Chicken)
 * Sheep
 * Zombie
 * Ghost
