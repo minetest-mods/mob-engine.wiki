@@ -1,11 +1,11 @@
-### Capabilities
-* Health Points: 5
-* Posture: Friendly
-* Drop: Raw Chicken Flesh (1|100%), Feather (1-2|45%)
-* Food: Chicken Feeder
-* Feed time interval: 5 days
-* Hydration: _not necessary_
-* Follow item: Wheat Seeds
+### Basic Attributes
+* **Health Points:** 5
+* **Posture:** Friendly
+* **Drop:** Raw Chicken Flesh (1|100%), Feather (1-2|45%)
+* **Food:** Chicken Feeder
+* **Feed time interval:** 5 days
+* **Hydration:** _not necessary_
+* **Follow item:** Wheat Seeds
 
 ### How to find
 They can be found in green biomes. This represents the majority of environments with vegetation.
