@@ -5,4 +5,4 @@
 * **Attack Damage:** 2
 
 ### How to find
-All biomes and caves
+All biomes and caves.
