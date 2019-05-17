@@ -14,3 +14,4 @@ It may have other utilities but the main goal is to keep the MOB in case of clea
 
 ## Feeders
 Feeder are basically blocks for storing many food portions of that will be used by captive animals.
+When you point to one (in the world or inventory), you can see the percentage in stock and the number of servings stored.
