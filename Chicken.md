@@ -2,7 +2,8 @@
 * Health Points: 5
 * Posture: Friendly
 * Drop: Raw Chicken Flesh (1|100%), Feather (1-2|45%)
-* Feed: Chicken Feeder
+* Food: Chicken Feeder
+* Feed time interval: 5 days
 * Hydration: _not necessary_
 
 ### How to find
