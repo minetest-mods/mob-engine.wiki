@@ -17,4 +17,5 @@ To keep a live sheep just put them close to a Sheep Feeder.
 
 ### Additional Info
 * Raw Sheep Flesh can be cooked to be consumed and better supply the player hunger.
+* Sheeps can be sheared using the Shears. The wool will regrow after 3 days.
 * Sheep Feeder can be filled with Straw.
